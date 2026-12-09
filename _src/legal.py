@@ -18,7 +18,7 @@ PRIVACY = '''
 <p>When you share a list or join one, the other people on that list can see the list and its items, your name, email address and profile picture, and which items you added or bought. Only the people on the list can see it.</p>
 <h2>4. Camera, microphone and other features</h2>
 <ul>
-<li><strong>Camera:</strong> used only when you scan a barcode or take an item photo. Images are processed on your device.</li>
+<li><strong>Camera:</strong> used only while the barcode scanner is open or when you take an item photo. Barcodes are read on your device; no picture is uploaded.</li>
 <li><strong>Barcode and picture search:</strong> when you scan a barcode, the barcode number is sent to Open Food Facts to find the product name. When you search for an item picture, your search words are sent to Open Food Facts, Openverse and Wikimedia Commons. "Search Google Images" opens your browser.</li>
 <li><strong>Microphone (Add by Voice):</strong> your phone's own speech recognition service (Google on Android, Apple on iPhone and iPad) turns your speech into text; GrociList receives only the text. That service's own privacy policy applies.</li>
 <li><strong>Recipe import:</strong> when you paste a recipe link, the app downloads that web page from its website to read the recipe.</li>
