@@ -1,0 +1,57 @@
+/* GrociList website (Mirwais 2026-12-09)
+   VOICE   warm, clear, family; the polish of an iPhone app page
+   IDEA    the page behaves like the app: a phone with a live list, glass bars, tick circles
+   PICTURE a GrociList phone showing a shared list, with "Added by" and "Buy Again" cards
+   COLOUR  the app icon: mint gradient #71F1B8 to #30AF8F, navy #10283D, tomato accent #FF6B4A
+   TYPE    Plus Jakarta Sans 800 titles, Inter body; LAYOUT bands to the edges, 1180px content */
+:root{--bg:#fff;--bg2:#F2FBF7;--card:#fff;--ink:#10283D;--soft:#4A6275;--line:#DDEBE5;--mint:#38BA94;--mint2:#71F1B8;--deep:#17805A;--navy:#10283D;--tomato:#E8553A;--glass:rgba(255,255,255,.78);--shadow:0 24px 60px rgba(16,40,61,.16);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0A1823;--bg2:#0F2230;--card:#132A3A;--ink:#E9F6F1;--soft:#9DB5C4;--line:#1F3A4C;--deep:#5EE0B4;--tomato:#FF7A5E;--glass:rgba(19,42,58,.8);--shadow:0 24px 60px rgba(0,0,0,.45);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0A1823;--bg2:#0F2230;--card:#132A3A;--ink:#E9F6F1;--soft:#9DB5C4;--line:#1F3A4C;--deep:#5EE0B4;--tomato:#FF7A5E;--glass:rgba(19,42,58,.8);--shadow:0 24px 60px rgba(0,0,0,.45);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800;letter-spacing:-.02em}
+h3{font-size:19px;font-weight:700}
+a{color:var(--deep)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+.lead{font-size:18.5px;color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 22px;border-radius:16px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px}
+.btn svg{width:26px;height:26px;flex:none}
+.btn small{display:block;font-size:11.5px;font-weight:500;opacity:.8;line-height:1.1}
+.btn span{line-height:1.15;text-align:start}
+.dark{background:var(--navy);color:#fff}
+:root[data-theme=dark] .dark,.btn.dark{background:#000}
+.ghost{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--glass);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font:800 21px "Plus Jakarta Sans",sans-serif;color:var(--ink);text-decoration:none;letter-spacing:-.02em}
+.logo img{width:38px;height:38px;border-radius:10px;box-shadow:0 4px 12px rgba(48,175,143,.35)}
+.nav{display:flex;gap:22px;margin-inline-start:auto;align-items:center;flex-wrap:wrap}
+.nav a{color:var(--soft);text-decoration:none;font-weight:600;font-size:15px}
+.nav a:hover{color:var(--ink)}
+.nav .btn{min-height:42px;padding:8px 18px;color:#fff;background:linear-gradient(135deg,#3CC79C,#17805A)}
+@media(max-width:760px){.nav .hide{display:none}.bar{min-height:60px}}
+@media(max-width:430px){.nav .hide2{display:none}.logo{font-size:19px}}
+/* footer */
+footer{background:var(--navy);color:#C9DCE6;padding:56px 0 34px}
+:root[data-theme=dark] footer{background:#06111A}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) footer{background:#06111A}}
+.fgrid{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px}
+footer .logo{color:#fff}footer p{margin:12px 0 0;font-size:14.5px;max-width:34ch}
+footer h4{margin:0 0 10px;color:#fff;font-size:14px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a{color:#C9DCE6;text-decoration:none;font-size:14.5px}footer a:hover{color:#fff}
+.legal{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:13.5px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:760px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fgrid>div:first-child{grid-column:1/-1}}
+/* document pages */
+.dhero{background:linear-gradient(160deg,var(--bg2),var(--bg));padding:64px 0 28px;border-bottom:1px solid var(--line)}
+.dhero h1{font-size:clamp(32px,5vw,48px);font-weight:800;letter-spacing:-.02em}
+.dhero p{color:var(--soft);margin:10px 0 0}
+.doc{max-width:760px;padding-top:34px;padding-bottom:80px}
+.doc h2{font-size:23px;margin:34px 0 8px;letter-spacing:-.01em}
+.doc li{margin:6px 0}.doc ol,.doc ul{padding-inline-start:22px}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:18px 0}
