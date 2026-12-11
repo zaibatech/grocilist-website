@@ -5,9 +5,9 @@ PRIVACY = '''
 <h2>1. Using GrociList without an account</h2>
 <p>You can use GrociList without signing in. Then your lists, items, prices, photos, shopping history, pantry, recipes and meal plan are stored <strong>only on your device</strong>. We never receive them.</p>
 <h2>2. Information stored when you sign in</h2>
-<p>If you sign in (with Google, or with Apple on iPhone and iPad), your data is kept in your account so it is backed up, can be restored on a new phone and can be shared. We store:</p>
+<p>If you sign in (with Google, with your email address and a password, or with Apple on iPhone and iPad), your data is kept in your account so it is backed up, can be restored on a new phone and can be shared. We store:</p>
 <ul>
-<li><strong>Account details</strong> from your sign-in provider: your name, email address, profile picture and an account ID.</li>
+<li><strong>Account details</strong>: your name, email address, profile picture (Google and Apple only) and an account ID. If you use an email address and a password, the password is handled only by Google Firebase Authentication; we never see or store it.</li>
 <li><strong>Your lists:</strong> list names, categories, items (names, quantities, units, notes, prices, stores), whether they are to buy or bought, how often you buy them, your budget and currency, and pantry amounts and expiry dates.</li>
 <li><strong>Shopping history:</strong> what you bought and when, and receipt totals you enter (kept for up to 25 months).</li>
 <li><strong>Recipes and meal plan</strong> you save (the meal plan keeps the last 60 days).</li>
@@ -33,7 +33,7 @@ PRIVACY = '''
 <h2>6. Service providers</h2>
 <ul>
 <li><strong>Google Firebase</strong> (Authentication and Cloud Firestore) stores your account and synced data on Google Cloud servers.</li>
-<li><strong>Google Sign-In</strong> and <strong>Sign in with Apple</strong> let you sign in.</li>
+<li><strong>Google Sign-In</strong>, <strong>Firebase email sign-in</strong> and <strong>Sign in with Apple</strong> let you sign in. Firebase sends the emails to confirm your address and to reset your password.</li>
 <li><strong>Apple App Store</strong> and <strong>Google Play</strong> handle any purchases. We never see your payment details.</li>
 <li><strong>Zoho Mail</strong> hosts our support email.</li>
 </ul>
