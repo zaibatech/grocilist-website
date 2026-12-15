@@ -24,7 +24,7 @@
   </nav>
 </div></header>
 <main>
-<section class="dhero"><div class="wrap"><h1>Privacy Policy</h1><p>Effective December 9, 2026</p></div></section>
+<section class="dhero"><div class="wrap"><h1>Privacy Policy</h1><p>Effective December 15, 2026</p></div></section>
 <article class="wrap doc">
 <div class="box">The short version: <strong>no ads, no tracking, no selling of your data</strong>. Without an account, your lists never leave your phone. You can delete everything at any time.</div>
 <p>GrociList is a shopping list app for iPhone, iPad and Android, made by <strong>Zaiba Technologies LLC</strong> ("we", "us"). This policy explains what the app stores, where, and the choices you have.</p>
@@ -35,16 +35,18 @@
 <ul>
 <li><strong>Account details</strong>: your name, email address, profile picture (Google and Apple only) and an account ID. If you use an email address and a password, the password is handled only by Google Firebase Authentication; we never see or store it.</li>
 <li><strong>Your lists:</strong> list names, categories, items (names, quantities, units, notes, prices, stores), whether they are to buy or bought, how often you buy them, your budget and currency, and pantry amounts and expiry dates.</li>
-<li><strong>Shopping history:</strong> what you bought and when, and receipt totals you enter (kept for up to 25 months).</li>
+<li><strong>Shopping history:</strong> what you bought and when, and the receipts you enter or scan: store, date, products, prices and totals (kept for up to 25 months).</li>
 <li><strong>Recipes and meal plan</strong> you save (the meal plan keeps the last 60 days).</li>
 <li><strong>Sharing details:</strong> who is on a shared list, the invite code, and who added or bought each item.</li>
+<li><strong>Your devices:</strong> the name of each device you sign in on (for example "Pixel 5"), whether it is a phone or a tablet, and when it was first and last used, so you can see and remove your devices. A device not used for 60 days is removed automatically.</li>
 </ul>
-<p><strong>Item photos you take stay on your device</strong>; they are not uploaded.</p>
+<p><strong>Item photos and receipt pictures stay on your device</strong>; they are not stored in your account.</p>
 <h2>3. Shared lists</h2>
 <p>When you share a list or join one, the other people on that list can see the list and its items, your name, email address and profile picture, and which items you added or bought. Only the people on the list can see it.</p>
 <h2>4. Camera, microphone and other features</h2>
 <ul>
-<li><strong>Camera:</strong> used only while the barcode scanner is open or when you take an item photo. Barcodes are read on your device; no picture is uploaded.</li>
+<li><strong>Camera:</strong> used only while the scanner is open or when you take an item photo. Barcodes are read on your device. A picture leaves your phone only when you scan a receipt (below).</li>
+<li><strong>Receipt scanning:</strong> when you scan a receipt (a photo, a screenshot or a PDF), it is sent to Google Gemini through Firebase AI Logic, which reads the store, date, products and prices. Nothing is saved until you check and confirm it. Google's terms for this service apply.</li>
 <li><strong>Barcode and picture search:</strong> when you scan a barcode, the barcode number is sent to Open Food Facts to find the product name. When you search for an item picture, your search words are sent to Open Food Facts, Openverse and Wikimedia Commons. "Search Google Images" opens your browser.</li>
 <li><strong>Microphone (Add by Voice):</strong> your phone's own speech recognition service (Google on Android, Apple on iPhone and iPad) turns your speech into text; GrociList receives only the text. That service's own privacy policy applies.</li>
 <li><strong>Recipe import:</strong> when you paste a recipe link, the app downloads that web page from its website to read the recipe.</li>
@@ -60,7 +62,9 @@
 <ul>
 <li><strong>Google Firebase</strong> (Authentication and Cloud Firestore) stores your account and synced data on Google Cloud servers.</li>
 <li><strong>Google Sign-In</strong>, <strong>Firebase email sign-in</strong> and <strong>Sign in with Apple</strong> let you sign in. Firebase sends the emails to confirm your address and to reset your password.</li>
+<li><strong>Google Gemini</strong> (through Firebase AI Logic) reads the receipts you scan.</li>
 <li><strong>Apple App Store</strong> and <strong>Google Play</strong> handle any purchases. We never see your payment details.</li>
+<li><strong>RevenueCat</strong> keeps track of your GrociList Premium subscription. It receives your account ID and your purchase details from Apple or Google, never your payment details.</li>
 <li><strong>Zoho Mail</strong> hosts our support email.</li>
 </ul>
 <p>We may also share information if the law requires it, or to protect our rights, our users or the public.</p>
